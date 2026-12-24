@@ -47,13 +47,13 @@ nav a {
     background-color: #245c88;
     padding: 10px 22px;
     border-radius: 8px;
-    transition: 0.3s;
+    
 }
 
 nav a:hover {
     background-color: #d9eaf7;
     color: #123553;
-    transform: translateY(-3px);
+  
 }
 
 
@@ -96,16 +96,16 @@ section p {
 
 section img {
     max-width:40%;
-    width: 500;
+    width: 500px;
     height: auto;
     border-radius: 12px;
     margin: 10px 0;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-    transition: 0.3s;
+   
 }
 
 section img:hover {
-    transform: scale(1.03);
+ 
     box-shadow: 0 8px 20px rgba(20, 55, 85, 0.25);
 }
 
@@ -120,13 +120,13 @@ main a {
     padding: 10px 18px;
     border-radius: 7px;
     margin: 5px 0;
-    transition: 0.3s;
+ 
 }
 
 main a:hover {
     background-color: #174c78;
     color: white;
-    transform: translateY(-2px);
+  
 }
 
 
@@ -162,11 +162,11 @@ article {
     border-radius: 12px;
     padding: 25px;
     margin: 20px 0;
-    transition: 0.3s;
+   
 }
 
 article:hover {
-    transform: translateY(-5px);
+  
     box-shadow: 0 8px 20px rgba(20, 55, 85, 0.15);
 }
 
@@ -177,7 +177,7 @@ article h3 {
 
 
 
-section:last-child li {
+section li {
     background: #e2edf6;
     border-left: 4px solid #286b9e;
     padding: 12px 18px;
