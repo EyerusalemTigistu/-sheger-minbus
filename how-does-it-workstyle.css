@@ -1,0 +1,176 @@
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #dce8f3, #edf2f7, #cbdbea);
+    color: #263747;
+    line-height: 1.7;
+}
+
+
+header {
+    background: linear-gradient(135deg, #102d4b, #174c78, #0b2945);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.pageheader h1 {
+    margin: 0;
+    font-size: 38px;
+    letter-spacing: 1px;
+}
+
+.pageheader p {
+    color: #d4e6f5;
+    font-size: 17px;
+    margin: 10px 0 25px;
+}
+.pagenav a{
+    color: rgb(28, 13, 117);
+    text-decoration:none;
+    margin: 0 15px;
+    font-weight: bold;
+    text-align: center;
+     padding: 15px;
+    border-radius: 10px;
+    background-color: #7aa6c9;
+
+}
+.pagenav a:hover{
+
+       color: #b30202;
+
+}
+.content{
+    width: 85%;
+    margin: 30px auto;
+    background: rgba(255, 255, 255, 0.618);
+    padding: 25px;
+    border-radius: 10px;
+
+}
+.content h2{
+      color: #173b63;
+
+}
+.content hr{
+    border: 1px solid #390cc1;
+    margin: 30px 0;
+
+}
+.intro{
+    text-align: center;
+    padding: 15px;
+
+}
+.traveltip{
+      padding: 12px;
+
+}
+.travelstep{
+     background:#7aa6c9;;
+    border-left: 8px solid #020e18;
+    padding: 15px 20px;
+    margin: 20px 0;
+    border-radius: 5px;
+
+}
+.travelstep h3{
+    color: #010a13;
+    margin-top: 0;
+
+}
+.travelsteps{
+    background: #e6f2ff74;
+    padding: 12px;
+    margin: 25px 0;
+    border-radius: 8px;
+
+}
+.traveltip li{
+         margin: 10px 0;
+     
+     
+}
+.pickupinfo{
+    text-align: center;
+    background: #e3edf7;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 8px;
+
+
+}
+.pickupinfo a{
+    display: inline-block;
+    background: #173b63;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+.pickupinfo a:hover{
+     background: #782431;
+
+}
+.pagefooter{
+    background:#173b63;;
+    color: white;
+    padding: 30px;
+    text-align: center;
+
+}
+.contactinfo{
+    max-width: 600px;
+    margin: auto;
+
+}
+.contactinfo h2 {
+    color: #ffd166;
+}
+.contactinfo form {
+    text-align: left;
+    margin-top: 20px;
+}
+.contactinfo input,.contactinfo textarea
+ {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+.contactinfo button {
+    background: #ffd166;
+    color: #173b63;
+    display:flex;
+    border: none;
+    padding: 15px 25px;
+    margin: auto;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+   
+}
+
+.contactinfo button:hover {
+    background: #f07f3d;
+}
+.copyright {
+    border-top: 1px solid #496580;
+    padding-top: 15px;
+    margin-top: 30px;
+}
+
+
+
+
